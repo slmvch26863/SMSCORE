@@ -1,0 +1,18 @@
+import type { Metadata } from 'next'
+import './globals.css'
+import { SmProvider } from '../lib/sm-store'
+
+export const metadata: Metadata = {
+  title: 'SM SCORE — Fenerbahçe Taraftar Merkezi',
+  description: 'Canlı Süper Lig puan durumu, Fenerbahçe fikstürü, kadro ve taraftar oyunları',
+}
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="tr">
+      <body className="bg-[#060b19] text-white antialiased">
+        <SmProvider>{children}</SmProvider>
+      </body>
+    </html>
+  )
+}
